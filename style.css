@@ -97,7 +97,7 @@ background:#fafaf7;
 -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/12px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/12px 100%}
 .mast{text-align:center}
 .mast h2{font:500 clamp(4rem,11vw,8.5rem)/.9 var(--serif);letter-spacing:-.045em}
-.mast p{display:flex;justify-content:space-between;gap:8px 24px;margin-top:clamp(14px,2vw,24px);padding:9px 2px;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);font-size:.95rem;color:var(--soft)}
+.mast p{margin-top:clamp(14px,2vw,24px);padding:9px 2px;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);font-size:.95rem;color:var(--soft)}
 .desk{font:600 1.2rem/1.2 var(--serif);letter-spacing:-.01em;margin-top:clamp(40px,5vw,60px);padding:10px 0;border-top:3px solid var(--rule);border-bottom:1px solid var(--hair)}
 .papers{--gap:clamp(32px,4.4vw,60px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--gap);margin-top:8px}
 .papers .paper{position:relative}
@@ -190,5 +190,4 @@ html{scroll-padding-top:120px}}
 .papers .paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center;padding:12px 0 28px}
 .papers .paper+.paper{border-top:1px solid var(--hair)}.papers .paper+.paper::before{display:none}}
 @media(max-width:600px){
-.papers .paper{display:block;padding-bottom:32px}
-.mast p span:nth-child(2){display:none}}
+.papers .paper{display:block;padding-bottom:32px}}
