@@ -52,6 +52,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ice);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
 img,svg{display:block;max-width:100%}
+img{background-size:cover;background-position:center}
 a{color:var(--cold);text-underline-offset:.2em;text-decoration-thickness:1px}
 a:hover{color:var(--warm)}
 :focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:2px}
